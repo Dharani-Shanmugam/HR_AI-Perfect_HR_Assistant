@@ -1,0 +1,380 @@
+LEAVE POLICY & PAID TIME OFF (PTO)
+
+Company: DataInsight Solutions
+Effective Date: April 1, 2024
+Document Version: 2.5
+Policy Owner: Human Resources Department
+
+=== TABLE OF CONTENTS ===
+1. Leave Year & Accrual
+2. Casual Leave (CL)
+3. Sick Leave (SL)
+4. Earned Leave (EL)
+5. Special Leaves
+6. Public Holidays
+7. Leave Application & Approval
+8. Leave Encashment
+9. Leave During Notice Period
+10. Restrictions & Limitations
+11. Force Majeure & Emergency Leave
+
+=== 1. LEAVE YEAR & ACCRUAL ===
+
+LEAVE YEAR
+- Leave year runs from April 1 to March 31 of next year
+- Leaves are credited on April 1 of each year
+- For new joiners: Pro-rata basis calculated from joining date
+
+ACCRUAL SCHEDULE
+- Casual Leave: 1 day per month (12 days/year)
+- Sick Leave: 1 day per month (10 days/year)
+- Earned Leave: 1.67 days per month (20 days/year)
+- All leaves credited upfront on April 1
+
+ELIGIBILITY
+- Full-time employees: Eligible for all leaves from day 1
+- Probationary employees: Only medical emergencies (5 days max)
+- Contractual/temporary staff: Only statutory leaves
+- Remote employees: Same entitlements as office staff
+
+=== 2. CASUAL LEAVE (CL) ===
+
+DEFINITION
+Leave for personal/family needs not covered under other categories
+
+ENTITLEMENT
+- 12 days per leave year
+- Can be taken in half-day increments (minimum 2 hours)
+- Quarterly pro-rata release: 3 days every quarter
+
+USAGE GUIDELINES
+- Can be taken on any working day
+- No medical certificate required
+- Advance notice: 1 day preferred (except emergencies)
+- Not applicable on weekends or public holidays
+- Cannot exceed 3 consecutive days without approval
+
+RESTRICTIONS
+- Cannot combine CL with weekend without approval
+- Not allowed on critical project deadlines
+- Not allowed on high-priority deliverables
+- Manager discretion for project requirements
+
+=== 3. SICK LEAVE (SL) ===
+
+PURPOSE
+Leave due to personal or dependent family member illness
+
+ENTITLEMENT
+- 10 days per leave year (non-cumulative)
+- Unused leaves not carried forward
+- Can be taken in half-day increments
+
+MEDICAL EVIDENCE
+- Certificate required for leaves exceeding 2 consecutive days
+- Medical certificate from registered medical practitioner
+- Company-approved doctor list available
+- Medical leave beyond 10 days becomes unpaid
+
+DEPENDENT ILLNESS
+- Can be used for spouse, children, or parents hospitalization
+- Medical certificate with relationship proof required
+- Max 5 days per year for dependent illness
+
+RESTRICTIONS
+- Cannot be combined with casual/earned leave for extended vacation
+- Cannot be taken consecutively without certification
+- If taken before/after public holiday, certificate mandatory
+
+=== 4. EARNED LEAVE (EL) ===
+
+PURPOSE
+Paid annual vacation for rest and recreation
+
+ENTITLEMENT
+- 20 days per leave year
+- Can be carried forward: Maximum 5 days to next year
+- Unused leaves (beyond 5) encashed at year-end
+- For long service: Additional 1 day per 5 years (max 30 days total)
+
+USAGE GUIDELINES
+- Minimum advance notice: 10 days
+- Plan leaves with manager to ensure business continuity
+- Can be taken in part-days (minimum 0.5 day)
+- Can be combined with weekends/public holidays
+- Approval based on team requirements
+
+RESTRICTIONS
+- Not more than 3 consecutive weeks
+- Not more than 2 leaves of 10+ days per year
+- Not applicable during company-wide busy periods
+- Pending performance review blocks leave approval
+- Notice period constraint (see section 9)
+
+PLANNING & APPROVAL
+- Submit leave request minimum 10 days in advance
+- Approval by direct manager and HR
+- Approval within 3 working days
+- Denial with reason if operational constraints exist
+
+=== 5. SPECIAL LEAVES ===
+
+BEREAVEMENT LEAVE (BL)
+- Death of immediate family: 5 days
+- Definition: Spouse, children, parents, in-laws, siblings
+- Death of extended family: 2 days
+- Paid leave (full salary paid)
+- Requires death certificate
+- Immediate notification to manager/HR
+
+MARRIAGE LEAVE
+- For employee's marriage: 5 consecutive days
+- For spouse in immediate family: 2 days
+- Paid leave with advance notice (30 days)
+- Marriage card or invitation required
+- Approval from CEO for dates
+
+MATERNITY LEAVE (ML)
+- Duration: 16 weeks (4 weeks pre-delivery + 12 weeks post)
+- Pre-delivery: 2 weeks mandatory + 2 weeks optional
+- Post-delivery: 12 weeks mandatory
+- Paid leave (full salary + benefits)
+- Medical certificate required
+- Can extend up to 2 weeks unpaid with approval
+- Job security & benefits continuity guaranteed
+
+PATERNITY LEAVE (PL)
+- Duration: 10 days
+- Timing: 6 months from child's birth
+- Can be split into 2 periods
+- Paid leave (full salary)
+- Birth certificate required
+- Benefits continuity guaranteed
+
+ADOPTION LEAVE
+- Duration: 12 weeks (similar to maternity leave)
+- Applicable for both male and female employees
+- Requires adoption order from court
+- Paid leave with full benefits
+- Can extend up to 2 weeks unpaid
+
+MEDICAL TERMINATION LEAVE
+- Miscarriage/medical termination: 2 weeks paid
+- Medical certificate required
+- Available for all employees
+
+PARENTAL CARE LEAVE
+- Up to 10 days per year for elderly parent care
+- Medical certificate required
+- Can be split across year
+- Subject to approval
+
+JURY DUTY & COURT LEAVE
+- Paid leave for legally mandated appearances
+- Court order documentation required
+- Full pay during absence
+- Any honorarium goes to company
+
+SABBATICAL LEAVE
+- Up to 3 months unpaid leave
+- Eligibility: After 5 years continuous service
+- Approval by CEO and Board
+- Benefits may be suspended during period
+- Job security not guaranteed
+
+=== 6. PUBLIC HOLIDAYS ===
+
+NATIONAL HOLIDAYS
+- 15 paid public holidays per year including:
+  - Republic Day (26 January)
+  - Independence Day (15 August)
+  - Gandhi Jayanti (2 October)
+  - Christmas (25 December)
+  - State-specific holidays as per location
+
+OPTIONAL HOLIDAYS (OL)
+- 2 optional holidays for religious observance
+- Must be specified within 7 days of appointment
+- Can be changed once per year
+- No prior approval needed
+
+HOLIDAY FALLING ON WEEKEND
+- Adjacent day off OR leave encashment
+- Decided by HR department
+- Intimation provided in advance
+
+WORKING ON PUBLIC HOLIDAY
+- Mandatory service: Paid at 2x base pay
+- Emergency situations with manager approval
+- Compensatory off within 30 days
+- Public holiday pay + compensatory off if not taken
+
+=== 7. LEAVE APPLICATION & APPROVAL ===
+
+APPLICATION PROCESS
+1. Submit request on HR Portal (hr.datainsight.com)
+2. Select leave type, dates, and reason
+3. Submit for manager approval
+4. Manager approves/rejects within 3 days
+5. HR processes the leave
+6. Confirmation email sent
+
+REQUIRED INFORMATION
+- Leave type and duration
+- Reason for leave
+- Approval chain (manager, HR)
+- Emergency contact number
+- Coverage plan for pending work
+
+ADVANCE NOTICE REQUIREMENTS
+- Casual Leave: 1 day
+- Earned Leave: 10 days
+- Sick Leave: Same day (if emergency)
+- Special Leaves: 30 days
+- Medical evidence: Within 3 days
+
+APPROVAL AUTHORITY
+- Manager (first approval)
+- HR Department (HR approval)
+- Director/CEO (for extended leaves)
+- Board (for sabbaticals)
+
+REJECTION REASONS
+- Insufficient notice
+- Critical business period
+- Unplanned coverage gaps
+- Performance review pending
+- Pending disciplinary action
+
+=== 8. LEAVE ENCASHMENT ===
+
+EARNED LEAVE ENCASHMENT
+- Unused EL (beyond 5-day carry forward): Encashed on March 31
+- Calculation: Days × (Daily rate based on last drawn salary)
+- Payment within 5 days of encashment date
+- Encashed leaves do not count towards leave year
+
+CASUAL LEAVE ENCASHMENT
+- Unused CL: Encashed at year-end
+- Calculation: Days × (Daily base salary rate)
+- Optional encashment (can choose to forfeit)
+
+SEPARATION ENCASHMENT
+- On resignation/termination: All unused EL encashed
+- CL (up to 5 days) may be encashed
+- Calculation based on last drawn salary
+- Paid within 15 days of separation
+
+LEAVE ENCASHMENT RESTRICTIONS
+- Only for contractual ends or surplus leaves
+- Cannot request mid-year encashment
+- Tax implications: Employee liable for taxes
+- Encashment not allowed during employment
+
+=== 9. LEAVE DURING NOTICE PERIOD ===
+
+DURING RESIGNATION
+- Earned Leave: Can be taken during notice period
+- Casual Leave: Not allowed
+- Sick Leave: Medical emergencies only (requires certificate)
+- Special Leaves: Not applicable
+
+NOTICE PERIOD LEAVE REQUEST
+- Manager approval still required
+- HR coordination needed
+- Knowledge transfer to be completed
+- Exit interviews to be conducted
+
+LEAVE RESTRICTIONS DURING NOTICE
+- Not more than 5 days total during notice period
+- Must maintain work coverage
+- Medical emergency exceptions available
+- Disciplinary action cases: Limited to statutory leaves
+
+=== 10. RESTRICTIONS & LIMITATIONS ===
+
+GENERAL RESTRICTIONS
+- Leaves cannot be "banked" across multiple years (except 5-day EL carryover)
+- Part-time work while on leave: Not permitted
+- Leaves cannot be extended without approval
+- Taking leave after already leave approved: Restricted
+
+BLACKOUT DATES
+- During company-wide projects/events
+- During peak business seasons (specified annually)
+- Specific department-dependent timelines
+- Financial quarter-end/close periods
+
+UNAUTHORIZED ABSENCE
+- Failure to report work without leave: Unauthorized absence
+- Not marked present, not marked leave
+- Potential disciplinary action
+- 3+ consecutive days: May result in termination
+
+LEAVE BEYOND ENTITLEMENT
+- Not automatically disapproved
+- Can take with manager approval
+- Unpaid status: Full absence without salary
+- Benefits suspended during period
+
+=== 11. FORCE MAJEURE & EMERGENCY LEAVE ===
+
+CIRCUMSTANCES COVERED
+- Natural disasters (flood, earthquake, cyclone)
+- Pandemic/epidemic lockdown
+- Emergency hospitalization
+- Family emergency beyond employee control
+- Government-mandated closures
+
+EMERGENCY LEAVE PROCESS
+- Immediate notification to manager
+- Formal request to HR within 24 hours
+- Medical/official proof within 5 days
+- Approval by HR Director
+- May be paid or unpaid (decided on case basis)
+
+COVID-19 RELATED LEAVE
+- Quarantine leave: Paid leave with medical certificate
+- Vaccination leave: Paid leave (max 2 days)
+- Medical leave for COVID: Paid leave
+- Pandemic lockdown: Special arrangements by company
+
+=== POLICY HIGHLIGHTS ===
+
+KEY TAKEAWAYS
+✓ Transparent leave allocation
+✓ Work-life balance priority
+✓ Fair and non-discriminatory application
+✓ Supportive for health and family needs
+✓ Reasonable advance notice
+✓ Professional coverage planning
+✓ Grievance redressal available
+
+EMPLOYEE RESPONSIBILITIES
+- Plan leaves in advance
+- Provide timely notice
+- Maintain work coverage
+- Complete pending handover
+- Return to work as scheduled
+- Know leave balance regularly
+
+MANAGER RESPONSIBILITIES
+- Process leave requests promptly
+- Provide clear rejection reasons
+- Plan team coverage
+- Support employee well-being
+- Maintain leave records
+- Report violations to HR
+
+=== AMENDMENTS & UPDATES ===
+
+This policy is reviewed annually in December.
+Changes effective April 1 each year.
+Amendment notification: 30 days in advance
+Employee feedback welcome: feedback@datainsight.com
+
+For clarifications, contact HR:
+Email: hr@datainsight.com
+Phone: 080-XXXX-XXXX
+Office: Building B, 5th Floor
+Hours: 10 AM - 6 PM, Monday - Friday

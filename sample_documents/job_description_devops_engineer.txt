@@ -1,0 +1,162 @@
+JOB DESCRIPTION
+Position: DevOps Engineer | Infrastructure & SRE
+
+Company: CloudScale Technologies
+Location: Bangalore, India (Hybrid)
+Employment Type: Full-time
+Seniority Level: Mid-level
+Salary Range: ₹18-25 LPA (based on experience)
+
+ABOUT THE COMPANY
+CloudScale Technologies is a rapidly growing cloud infrastructure and DevOps solutions provider. We serve 500+ enterprise clients across industries, managing 10,000+ microservices and 50 petabytes of data. Our mission is to help organizations scale their infrastructure efficiently and securely.
+
+POSITION OVERVIEW
+We're looking for an experienced DevOps Engineer to join our Infrastructure & Site Reliability Engineering (SRE) team. You'll work on designing, deploying, and maintaining our cloud infrastructure, ensuring 99.99% uptime for critical systems serving millions of users daily.
+
+KEY RESPONSIBILITIES
+- Design, implement, and maintain Kubernetes clusters supporting 1000+ microservices
+- Develop and optimize CI/CD pipelines for rapid and reliable deployments
+- Implement Infrastructure as Code (IaC) using Terraform and Ansible
+- Monitor systems and applications using Prometheus, Grafana, and ELK Stack
+- Implement and manage container orchestration and networking
+- Optimize cloud infrastructure for cost, performance, and security
+- Troubleshoot and resolve production incidents (SRE practices)
+- Create automation scripts to reduce manual operational work
+- Implement disaster recovery and business continuity strategies
+- Collaborate with development and product teams on deployment strategies
+- Document infrastructure architecture and operational runbooks
+- Conduct capacity planning and performance optimization
+
+REQUIRED QUALIFICATIONS
+- 3+ years of DevOps or SRE experience
+- Strong knowledge of Kubernetes and container technologies (Docker)
+- Experience with AWS or GCP (hands-on)
+- Proficiency in Infrastructure as Code (Terraform, CloudFormation)
+- Strong shell scripting skills (Bash, Python)
+- Experience with CI/CD tools (Jenkins, GitLab CI, GitHub Actions)
+- Understanding of Linux/Unix systems administration
+- Knowledge of networking, DNS, load balancing concepts
+- Experience with monitoring and logging (ELK, Prometheus, Grafana)
+- Strong problem-solving and troubleshooting skills
+- Knowledge of containerization best practices
+- Bachelor's degree in Computer Science or related field
+
+PREFERRED QUALIFICATIONS
+- Experience with service mesh (Istio, Linkerd)
+- Knowledge of Infrastructure as Code frameworks
+- Experience with Helm for Kubernetes package management
+- Familiarity with observability concepts and tools
+- Knowledge of security best practices (SSL/TLS, RBAC, network policies)
+- Experience with databases (PostgreSQL, MongoDB) optimization
+- Kubernetes certification (CKA, CKAD)
+- AWS certification (Solutions Architect, DevOps Engineer)
+- Experience with multi-cloud deployments
+- Incident management and on-call experience
+- Background in distributed systems
+
+TECHNICAL SKILLS REQUIRED
+- Containerization: Docker, container registries
+- Orchestration: Kubernetes (pods, deployments, services, ingress)
+- Cloud Platforms: AWS (EC2, S3, RDS, VPC) or GCP
+- Infrastructure as Code: Terraform, CloudFormation, Ansible
+- CI/CD: Jenkins, GitLab CI, GitHub Actions, ArgoCD
+- Monitoring & Logging: Prometheus, Grafana, ELK Stack, Datadog
+- Programming: Bash, Python, Go (preferred)
+- Version Control: Git, GitHub, GitLab
+- Networking: TCP/IP, DNS, load balancing, VPN
+
+WHAT WE OFFER
+- Competitive salary with annual performance bonus
+- Stock options with 4-year vesting
+- Comprehensive health insurance (medical, dental, vision)
+- Flexible work hours and hybrid work arrangement (2 days remote)
+- Professional development budget: ₹1.5 lakhs annually
+- Cloud certification exam sponsorship
+- Paid conference attendance (1-2 events per year)
+- 18 days paid time off + public holidays
+- Parental leave (12 weeks)
+- Wellness programs and gym membership
+- Free meals, snacks, and beverages
+- Learning and development opportunities
+- Collaborative and fast-paced work environment
+- Opportunity to work with cutting-edge cloud technologies
+
+TEAM STRUCTURE
+You'll report to the Senior SRE Manager and work within a team of 8 DevOps/SRE engineers. Close collaboration with:
+- Development teams (50+ engineers)
+- Data engineering team
+- Security and compliance team
+- Product and business teams
+
+DAY-TO-DAY ACTIVITIES
+- Deploy and manage Kubernetes clusters
+- Review infrastructure code and automation
+- Respond to production alerts and incidents
+- Conduct capacity planning and performance tuning
+- Mentor junior DevOps engineers
+- Participate in on-call rotation (1 week per month)
+- Attend daily standups and sprint planning
+
+INTERVIEW PROCESS
+1. Technical phone screening - Cloud & DevOps fundamentals (30 min)
+2. Technical assessment - Design a Kubernetes architecture (90 min take-home)
+3. Deep-dive technical interview - Infrastructure & SRE scenarios (90 min)
+4. System design interview - Design scalable CI/CD pipeline (60 min)
+5. Manager round - Team fit and expectations (45 min)
+6. Executive round with Head of Infrastructure (45 min)
+7. Reference checks and offer discussion
+
+KEY PROJECTS YOU'LL WORK ON
+- Kubernetes cluster upgrade and optimization
+- CI/CD pipeline modernization (Jenkins → GitLab CI)
+- Multi-cloud infrastructure implementation (AWS + GCP)
+- Disaster recovery infrastructure redesign
+- Observability and monitoring stack upgrade
+- Cost optimization initiatives (30% cloud cost reduction)
+- Security hardening and compliance automation
+
+SUCCESS METRICS FOR THIS ROLE
+- Infrastructure uptime: 99.99%
+- Deployment frequency: Daily deployments
+- MTTR (Mean Time to Recovery): < 15 minutes
+- Infrastructure provisioning time: < 5 minutes
+- Test automation coverage: > 90%
+- On-call incident response: < 5 minutes alert-to-response
+
+WHY JOIN CLOUDSCALE TECHNOLOGIES?
+- Work with cutting-edge cloud and container technologies
+- Scale: Manage infrastructure for millions of users
+- Learning: Continuous exposure to latest DevOps practices
+- Impact: Direct influence on company reliability and performance
+- Team: Work with experienced and collaborative engineers
+- Culture: Fast-paced, innovative, supportive environment
+- Growth: Clear career progression to senior/staff engineer roles
+
+SPECIAL NOTES
+- On-call: 1 week per month on-call rotation
+- Travel: Minimal (occasional customer site visits)
+- Remote: Hybrid arrangement - 2 days remote, 3 days office
+- Visa: Support available for visa sponsorship
+
+LOCATION & LOGISTICS
+- Office: Tech Park, Whitefield, Bangalore
+- Public transport: Metro accessible
+- Parking: Free parking available
+- Commute: Shuttle service from major areas
+
+HOW TO APPLY
+Submit your resume, cover letter, and GitHub profile link to careers@cloudscale.tech with subject line "DevOps Engineer Application - [Your Name]"
+
+Include in your application:
+- 1-2 examples of infrastructure projects you've worked on
+- Your experience with Kubernetes and orchestration
+- A brief description of the largest infrastructure you've managed
+- Any open-source contributions (if applicable)
+
+Application Deadline: 30 days from posting
+Response Time: 48 hours for shortlisted candidates
+
+EQUAL OPPORTUNITY STATEMENT
+CloudScale Technologies is an equal opportunity employer. We celebrate diversity and are committed to creating an inclusive environment for all employees.
+
+Join our team and help us build the future of cloud infrastructure! 🚀

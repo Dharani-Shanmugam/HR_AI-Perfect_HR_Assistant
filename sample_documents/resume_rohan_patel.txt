@@ -1,0 +1,215 @@
+ROHAN PATEL
+Quality Assurance Engineer | Test Automation Lead
+Email: rohan.patel@email.com | Phone: +91-8765432109 | LinkedIn: linkedin.com/in/rohan-patel-qa
+GitHub: github.com/rohanpatel | Portfolio: rohanqa.com
+
+PROFESSIONAL SUMMARY
+Experienced QA Engineer with 6+ years of expertise in quality assurance, test automation, and testing strategy. Skilled in designing comprehensive test scenarios, implementing automation frameworks, and ensuring product quality across web and mobile platforms. Proven ability to reduce testing cycle time by 50% and improve code coverage to 95%+. Strong analytical skills with experience leading quality initiatives and mentoring QA teams. Passionate about continuous improvement and implementing industry best practices.
+
+TECHNICAL SKILLS
+Test Automation
+- Selenium WebDriver (Expert): Python, Java, JavaScript
+- API Testing: Postman, REST-assured, pytest
+- Mobile Testing: Appium, XCUITest, Espresso
+- Load & Performance: JMeter, LoadRunner, Gatling
+- Framework Development: Page Object Model, Keyword-Driven
+
+Programming Languages
+- Python (Expert): Test automation, scripting
+- Java (Advanced): Automation framework development
+- JavaScript (Intermediate): Web automation with Cypress
+- SQL (Advanced): Database testing and validation
+
+Testing Tools & Frameworks
+- Test Management: TestRail, Zephyr, Azure Test Plans
+- CI/CD Integration: Jenkins, GitHub Actions, GitLab CI
+- Reporting: Allure, Extent Reports, custom dashboards
+- Version Control: Git, GitHub, GitLab
+
+Testing Methodologies
+- Manual Testing: Functional, regression, exploratory
+- Automated Testing: Unit, integration, end-to-end
+- Performance Testing: Load, stress, endurance testing
+- Security Testing: OWASP testing methodology
+- Agile/Scrum: Sprint-based QA activities
+
+Platforms & Technologies
+- Web: Chrome, Firefox, Safari, Edge (cross-browser)
+- Mobile: iOS, Android (simulator and real devices)
+- Cloud: AWS, Docker, Kubernetes for test environments
+- Databases: MySQL, PostgreSQL, MongoDB query validation
+
+PROFESSIONAL EXPERIENCE
+
+Test Automation Lead | InnovateTech Solutions, Bangalore | June 2020 - Present
+- Lead QA team of 5 engineers for enterprise application testing
+- Designed and implemented comprehensive test automation framework using Selenium and Python
+- Achieved 95%+ code coverage and reduced regression testing cycle from 5 days to 2 days
+- Mentored 3 junior QA engineers, conducting training on automation best practices
+- Implemented CI/CD pipeline for automated testing with Jenkins and GitHub Actions
+- Reduced critical bugs reaching production by 70% through improved test coverage
+- Established quality metrics dashboard, tracking test coverage, defect trends, and automation ROI
+- Collaborated with product team to define acceptance criteria and test scenarios
+
+QA Engineer (Automation) | TechCorp Systems, Bangalore | March 2018 - May 2020
+- Automated 500+ test scenarios for web application using Selenium WebDriver
+- Designed Page Object Model (POM) framework, improving test maintenance efficiency by 60%
+- Performed API testing using REST-assured, validating 100+ endpoints
+- Conducted cross-browser testing across Chrome, Firefox, Safari, and Edge
+- Implemented performance testing using JMeter, identifying bottlenecks and optimization opportunities
+- Created detailed test reports with screenshots and logs for bug tracking
+- Participated in agile ceremonies and test planning sessions
+
+QA Engineer (Manual) | WebFlow Digital, Pune | January 2017 - February 2018
+- Performed comprehensive functional and regression testing
+- Executed test cases across multiple platforms: web, iOS, and Android
+- Identified and documented 50+ bugs with clear reproduction steps
+- Participated in UAT (User Acceptance Testing) cycles
+- Conducted exploratory testing to identify edge cases and unexpected behaviors
+- Created test documentation and test case management
+
+EDUCATION
+Bachelor of Technology (B.Tech) - Information Technology
+Maharashtra Institute of Technology (MIT) Pune | Graduated: May 2016
+CGPA: 8.0/10.0
+
+CERTIFICATIONS & COURSES
+- ISTQB Certified Tester - Foundational Level (CTFL) - 2019
+- Selenium WebDriver Advanced - Udemy - 2020
+- API Testing with Postman & REST-assured - Coursera - 2021
+- Performance Testing & JMeter - Pluralsight - 2021
+- Docker & Kubernetes for QA - Udemy - 2022
+
+NOTABLE PROJECTS & ACHIEVEMENTS
+
+1. Enterprise Application Automation Framework
+Tech Stack: Selenium, Python, pytest, TestRail, Jenkins
+- Designed and implemented enterprise-grade automation framework
+- Covered 500+ test scenarios achieving 95%+ coverage
+- Reduced regression testing time from 5 days to 2 days
+- Integrated with CI/CD pipeline for continuous automated testing
+- Created comprehensive documentation and best practices guide
+
+2. Mobile App Testing Initiative
+Platforms: iOS & Android, Tools: Appium, XCUITest, Espresso
+- Set up mobile testing infrastructure for cross-platform app
+- Automated 200+ test scenarios for mobile app
+- Achieved device coverage: 15+ devices and 3 OS versions
+- Reduced mobile testing cycle from 3 days to 1 day
+- Implemented cloud-based device farm for continuous testing
+
+3. Performance Testing & Optimization
+Tools: JMeter, LoadRunner, Gatling, Monitoring: New Relic
+- Conducted load testing for 10K+ concurrent users
+- Identified performance bottlenecks in database queries
+- Documented optimization recommendations implemented by dev team
+- Performance improvement: 40% reduction in API response time
+- Baseline metrics established for continuous monitoring
+
+4. Test Automation Framework Development
+Architecture: Page Object Model, Data-driven testing
+- Built reusable automation framework used by 5-person team
+- Implemented 99% test stability (very low flakiness)
+- Reduced test maintenance overhead by 60%
+- Created training materials for team onboarding
+- Achieved ROI in 3 months through reduced manual testing
+
+TEST COVERAGE IMPROVEMENTS
+- Code coverage: 30% → 95% (3-year progression)
+- Test automation: 10% → 85% (from mostly manual)
+- Regression test time: 5 days → 2 days
+- Critical bugs reaching production: 15 → 2 per quarter
+- Test maintenance effort: Reduced by 60%
+
+QUALITY METRICS DASHBOARD
+Created comprehensive dashboard tracking:
+- Test coverage by module
+- Defect trend analysis
+- Automation ROI tracking
+- Test execution statistics
+- Performance metrics tracking
+- Release readiness metrics
+
+LEADERSHIP & MENTORING
+- Mentored 3 junior QA engineers
+- Conducted team training on automation tools and best practices
+- Participated in technical interviews for QA candidates
+- Led quality assurance process improvements
+- Contributed to QA best practices documentation
+
+TESTING EXPERTISE
+Functional Testing
+- Requirements traceability matrix creation
+- Test case design using various techniques
+- Boundary value analysis and equivalence partitioning
+- State and transition testing
+- Error guessing and exploratory testing
+
+Regression Testing
+- Regression test suite design and maintenance
+- Risk-based testing prioritization
+- Automated regression test execution
+- Regression testing process optimization
+
+Performance Testing
+- Load and stress testing scenarios
+- Scalability testing
+- Endurance testing
+- Performance metrics analysis
+- Optimization recommendations
+
+Security Testing
+- OWASP Top 10 vulnerability testing
+- SQL injection and XSS testing
+- Authentication/authorization testing
+- Data encryption validation
+- Security regression testing
+
+LANGUAGES
+- English: Fluent
+- Hindi: Native
+- Gujarati: Native
+
+TOOLS & TECHNOLOGIES PROFICIENCY MATRIX
+Expert Level: Selenium WebDriver, Python, pytest, TestRail, Postman, API Testing
+Advanced Level: Java, JavaScript, SQL, Jira, Jenkins, Appium
+Intermediate Level: JMeter, LoadRunner, Docker, Kubernetes, GraphQL
+
+PROFESSIONAL ACHIEVEMENTS
+- Reduced testing cycle time by 50% through automation
+- Improved code coverage from 30% to 95%
+- Mentored 3 QA engineers to senior roles
+- Implemented company-wide test automation standards
+- Achieved 99%+ test stability (low flakiness rate)
+- Zero critical bugs in last 2 releases
+- 40% reduction in API performance latency
+- Established quality metrics dashboard for executive reporting
+
+CONFERENCE & COMMUNITY
+- Speaker at QA Summit 2022: "Scaling Test Automation"
+- Active member: Indian QA Community
+- Contributor to open-source test automation projects
+- Technical blogger: Medium publication on QA practices
+
+ADDITIONAL SKILLS
+- Problem Analysis & Root Cause Analysis
+- Documentation & Technical Writing
+- Client Communication & Reporting
+- Agile/Scrum Methodologies
+- Test Planning & Estimation
+- Defect Management & Triage
+- Risk-Based Testing
+
+INTERESTS
+- Test automation best practices
+- Performance optimization
+- Mentoring junior testers
+- Writing technical blogs
+- Exploring new testing tools
+- Quality assurance innovations
+
+REFERENCES
+Available upon request
+
+---
+This resume reflects 6+ years of dedicated focus on quality assurance, test automation, and continuous improvement. Strong believer in the importance of quality and its impact on user satisfaction and business success.

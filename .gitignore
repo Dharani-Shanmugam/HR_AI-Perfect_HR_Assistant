@@ -1,0 +1,12 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+chroma_data/
+uploads/
+hr_ai.db
+*.egg-info/
+dist/
+build/
+.uv/
+.venv/

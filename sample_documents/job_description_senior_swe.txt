@@ -1,0 +1,63 @@
+JOB DESCRIPTION
+================
+
+Position: Senior Software Engineer
+Department: Engineering
+Location: Bangalore, India (Hybrid)
+Experience: 0-3 years
+Employment Type: Full-time
+
+About TechCorp Inc.
+-------------------
+TechCorp Inc. is a leading technology company specializing in AI-powered enterprise solutions. We serve Fortune 500 clients across healthcare, finance, and retail sectors.
+
+Role Overview
+-------------
+We are looking for a Senior Software Engineer to join our Platform Engineering team. You will design, develop, and maintain scalable backend systems that power our AI/ML pipelines. This is a high-impact role where you will work closely with product managers, data scientists, and DevOps engineers.
+
+Key Responsibilities
+--------------------
+- Design and implement scalable microservices using Python, FastAPI, and PostgreSQL
+- Lead architecture discussions and drive technical decisions for the team
+- Build and optimize data pipelines for real-time ML model serving
+- Implement CI/CD pipelines and ensure production reliability
+- Mentor junior engineers and conduct code reviews
+- Collaborate with cross-functional teams to translate business requirements into technical solutions
+- Participate in on-call rotation for production systems
+- Write comprehensive technical documentation
+
+Required Qualifications
+------------------------
+- B.Tech/M.Tech in Computer Science, Information Technology, or related field
+- 4-8 years of professional software development experience
+- Strong proficiency in Python with experience in FastAPI or Django
+- Solid experience with relational databases (PostgreSQL, MySQL) and NoSQL (MongoDB, Redis)
+- Experience with containerization (Docker) and orchestration (Kubernetes)
+- Understanding of microservices architecture and distributed systems
+- Proficiency with Git, CI/CD tools (Jenkins, GitHub Actions)
+- Strong problem-solving and communication skills
+
+Preferred Qualifications
+-------------------------
+- Experience with AWS or GCP cloud services
+- Knowledge of ML/AI concepts and frameworks (TensorFlow, PyTorch)
+- Experience with message queues (Kafka, RabbitMQ)
+- Familiarity with LangChain, LLM-based applications
+- Open-source contributions
+- Experience with Agile/Scrum methodologies
+
+Compensation
+------------
+- Competitive salary: INR 25-40 LPA based on experience
+- Annual performance bonus up to 15%
+- ESOPs for senior roles
+- Comprehensive health insurance
+- Learning budget of INR 50,000/year
+
+Interview Process
+-----------------
+1. Resume screening and initial HR call (30 minutes)
+2. Technical phone screen — DSA and system design (1 hour)
+3. Onsite technical round — Coding and architecture (2 hours)
+4. Behavioral and cultural fit round with hiring manager (45 minutes)
+5. Final HR discussion — compensation and offer

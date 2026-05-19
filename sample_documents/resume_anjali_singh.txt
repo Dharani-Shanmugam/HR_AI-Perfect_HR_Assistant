@@ -1,0 +1,184 @@
+ANJALI SINGH
+Machine Learning Engineer | Data Scientist
+Email: anjali.singh@email.com | Phone: +91-9123456789 | LinkedIn: linkedin.com/in/anjali-singh-ml
+GitHub: github.com/anjalising | Portfolio: anjaliml.com
+
+PROFESSIONAL SUMMARY
+Results-driven Machine Learning Engineer with 4+ years of experience building and deploying ML models in production. Strong expertise in supervised and unsupervised learning, deep learning, NLP, and computer vision. Proven track record of delivering ML solutions that improve business metrics by 30%+. Skilled in end-to-end ML pipeline development, data preprocessing, feature engineering, and model optimization. Strong programming skills in Python and SQL, with proficiency in TensorFlow, PyTorch, and scikit-learn. Passionate about leveraging data science to solve real-world problems.
+
+TECHNICAL SKILLS
+Machine Learning & AI
+- Supervised Learning: Linear/Logistic Regression, Decision Trees, Random Forest, SVM, Gradient Boosting
+- Unsupervised Learning: K-Means, Hierarchical Clustering, DBSCAN, PCA, t-SNE
+- Deep Learning: Neural Networks, CNNs, RNNs, LSTMs, Transformers
+- NLP: NLTK, spaCy, BERT, GPT models, Text Classification, Sentiment Analysis
+- Computer Vision: OpenCV, Image Classification, Object Detection, YOLO, Faster R-CNN
+- Recommendation Systems: Collaborative filtering, Content-based, Hybrid approaches
+- Time Series: ARIMA, Prophet, LSTM for forecasting
+- Reinforcement Learning: Basic Q-learning, Policy Gradient methods
+
+Libraries & Frameworks
+- Data Processing: Pandas, NumPy, Scipy, Scikit-learn
+- Deep Learning: TensorFlow, PyTorch, Keras
+- Visualization: Matplotlib, Seaborn, Plotly, Tableau
+- ML Ops: MLflow, Airflow, Docker, Kubernetes
+- Experimentation: Weights & Biases, Kubeflow, DVC
+
+Programming Languages
+- Python (Expert): Core language for ML development
+- SQL (Advanced): Query optimization, data extraction
+- Spark/PySpark (Intermediate): Large-scale data processing
+
+Data Technologies
+- Databases: PostgreSQL, MongoDB, Cassandra
+- Big Data: Apache Spark, Hadoop, Hive
+- Cloud: AWS (SageMaker, EC2, S3), Google Cloud (Vertex AI)
+- Data Warehousing: Snowflake, BigQuery
+
+PROFESSIONAL EXPERIENCE
+
+Machine Learning Engineer | DataIntelligence Corp, Bangalore | June 2021 - Present
+- Developed and deployed 8+ ML models in production, improving business metrics by 35%
+- Led development of recommendation system: Increased customer engagement by 28%
+- Implemented NLP pipeline for customer support: 40% reduction in manual review time
+- Built predictive model for customer churn: 92% accuracy, saving company ₹2 crores annually
+- Designed ML ops infrastructure: Model versioning, automated retraining, A/B testing
+- Mentored 2 junior data scientists, conducting code reviews and technical training
+- Optimized model inference latency: 500ms → 50ms using model quantization and batching
+- Implemented feature store: 60% reduction in feature engineering time across projects
+
+Data Scientist | AnalyticsHub Solutions, Bangalore | January 2020 - May 2021
+- Built machine learning models for fraud detection: 97% precision, 95% recall
+- Conducted A/B testing and causal inference: Identified 5 high-impact business initiatives
+- Performed EDA and feature engineering: 50+ features created and validated
+- Developed forecasting models for demand prediction: MAPE 8%, supporting ₹50cr inventory decisions
+- Created interactive dashboards: 100+ executive reports delivered
+- Automated data pipeline: Reduced data preparation time from 2 days to 2 hours
+
+Junior Data Scientist | InsightData Analytics, Pune | July 2019 - December 2019
+- Built classification models for lead scoring: 88% accuracy
+- Participated in data cleaning and feature engineering
+- Created data visualizations and reports
+- Supported model evaluation and performance tracking
+
+EDUCATION
+Master of Technology (M.Tech) - Computer Science with specialization in Machine Learning
+Indian Institute of Technology (IIT) Bombay | Graduated: July 2019
+CGPA: 8.8/10.0
+
+Bachelor of Technology (B.Tech) - Electronics & Communication Engineering
+National Institute of Technology (NIT) Rourkee | Graduated: May 2017
+CGPA: 8.2/10.0
+
+CERTIFICATIONS & COURSES
+- Deep Learning Specialization - Coursera (Andrew Ng) - 2021
+- Advanced Machine Learning with TensorFlow - Coursera - 2021
+- Natural Language Processing with PyTorch - Fast.ai - 2020
+- AWS Certified Machine Learning Specialty - 2021
+- Google Cloud Professional Data Engineer - 2022
+
+NOTABLE ML PROJECTS & ACHIEVEMENTS
+
+1. E-Commerce Recommendation System
+Tech Stack: Python, PyTorch, Spark, PostgreSQL, Airflow
+- Built collaborative filtering + deep learning hybrid model
+- 28% increase in click-through rate (CTR)
+- 35% improvement in conversion rate
+- Served 100M+ recommendations daily
+- A/B test: Statistical significance with p-value < 0.01
+
+2. Customer Churn Prediction
+Model: XGBoost ensemble, Feature engineering: 200+ features
+- 92% accuracy, 89% recall (minimizing false negatives)
+- Saved company ₹2 crores annually through early intervention
+- Feature importance analysis identified 10 key retention drivers
+- Model retraining: Automated monthly pipeline
+
+3. NLP-Based Customer Support Automation
+Model: BERT fine-tuned on company data, Infrastructure: TensorFlow Serving
+- 40% reduction in manual ticket review time
+- Automated routing: 95% accuracy
+- Sentiment analysis: 93% accuracy
+- Integrated with Zendesk for seamless deployment
+
+4. Demand Forecasting & Inventory Optimization
+Model: LSTM + Prophet ensemble, Uncertainty quantification: Quantile regression
+- MAPE: 8% (industry benchmark: 12%)
+- Supported ₹50 crores inventory decisions
+- 15% reduction in out-of-stock incidents
+- 12% reduction in excess inventory
+
+5. Fraud Detection System
+Model: Isolation Forest + Deep Autoencoder, Real-time latency: 50ms
+- 97% precision, 95% recall on test set
+- Prevented ₹5 crores in fraud losses (annual)
+- False positive rate: Only 0.5% (operational feasibility)
+- Real-time detection in production
+
+MODEL PERFORMANCE SUMMARY
+- Recommendation System: 28% CTR improvement
+- Churn Prediction: 92% accuracy, ₹2 crores saved
+- NLP Automation: 40% manual work reduction
+- Demand Forecasting: MAPE 8%
+- Fraud Detection: 97% precision, 95% recall
+
+DATA & INFRASTRUCTURE
+- Data Volume: Processed 100GB+ of data
+- Model Training: 1000+ experiments tracked in MLflow
+- Serving: 100M+ predictions daily
+- Latency: <50ms average inference time
+- Uptime: 99.95% model availability
+
+TECHNICAL ACHIEVEMENTS
+- Reduced model training time by 60% through distributed training
+- Implemented automated feature engineering: 50 features in 2 hours
+- Created reusable ML modules used across 5+ projects
+- Optimized model size: 500MB → 50MB using quantization
+- Achieved 99.95% model availability in production
+
+PUBLICATIONS & SPEAKING
+- Published: "Scalable ML Pipelines" - Towards Data Science
+- Speaker: ML Conference 2022 - "Production ML at Scale"
+- Contributor: Open-source ML libraries (GitHub stars: 500+)
+
+LEADERSHIP & COLLABORATION
+- Mentored 2 junior data scientists
+- Conducted interviews for 8+ data science candidates
+- Led technical design reviews for ML systems
+- Collaborated with product, engineering, and business teams
+
+LANGUAGES
+- English: Fluent
+- Hindi: Native
+- Marathi: Native
+
+PROFICIENCY MATRIX
+Expert: Python, TensorFlow, PyTorch, Pandas, Scikit-learn, SQL
+Advanced: PySpark, Airflow, Docker, AWS SageMaker, XGBoost
+Intermediate: Kubernetes, ONNX, Ray, Kubeflow
+
+ADDITIONAL SKILLS
+- Data Wrangling & EDA
+- Statistical Analysis & A/B Testing
+- MLOps & Model Deployment
+- Documentation & Technical Writing
+- Agile/Scrum Methodologies
+- Communication with Non-Technical Stakeholders
+
+INTERESTS
+- Large Language Models (LLMs) and prompt engineering
+- Responsible AI and model explainability
+- Computer vision applications
+- Time series forecasting
+- Distributed machine learning
+
+AWARDS & RECOGNITION
+- Best ML Project 2021: Company internal recognition
+- Patent: "Intelligent Recommendation System" - Filed 2022
+- Innovation Award: For fraud detection system
+
+REFERENCES
+Available upon request
+
+---
+This resume reflects 4+ years of focused experience in Machine Learning Engineering with emphasis on production-ready models and business impact. Passionate about building scalable, interpretable, and responsible ML systems.

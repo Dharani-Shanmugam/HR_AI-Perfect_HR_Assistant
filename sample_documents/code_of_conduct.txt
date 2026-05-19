@@ -1,0 +1,336 @@
+CODE OF CONDUCT & WORKPLACE ETHICS POLICY
+
+Organization: DataInsight Solutions
+Effective Date: January 1, 2024
+Document Version: 3.1
+Policy Owner: HR Department & Compliance
+
+=== TABLE OF CONTENTS ===
+1. Introduction & Purpose
+2. Core Values & Principles
+3. Professional Conduct
+4. Workplace Harassment & Discrimination
+5. Conflict of Interest
+6. Confidentiality & Data Protection
+7. Technology & Information Security
+8. Health & Safety
+9. Compliance with Laws
+10. Whistleblowing & Grievance Redressal
+11. Disciplinary Actions
+
+=== 1. INTRODUCTION & PURPOSE ===
+
+This Code of Conduct outlines the values, principles, and behavioral standards expected from all employees, contractors, and partners of DataInsight Solutions. It applies to everyone in the organization regardless of role, seniority, or location.
+
+PURPOSE
+- Maintain a safe, respectful, and inclusive workplace
+- Protect company assets and intellectual property
+- Ensure ethical business practices
+- Comply with applicable laws and regulations
+- Build trust with customers, partners, and stakeholders
+- Create a positive workplace culture
+
+=== 2. CORE VALUES & PRINCIPLES ===
+
+Our organization is built on these core values:
+
+INTEGRITY
+- Act honestly and transparently in all dealings
+- Keep your word and honor commitments
+- Report violations without fear of retaliation
+- Admit mistakes promptly
+
+RESPECT & INCLUSION
+- Treat everyone with dignity and respect
+- Celebrate diversity and different perspectives
+- Create an inclusive environment for all
+- Value opinions and contributions from all levels
+
+EXCELLENCE
+- Strive for quality in all work
+- Continuously improve skills and knowledge
+- Take ownership of responsibilities
+- Deliver on commitments
+
+ACCOUNTABILITY
+- Take responsibility for your actions
+- Follow through on decisions and promises
+- Be transparent about challenges and concerns
+- Report issues through proper channels
+
+=== 3. PROFESSIONAL CONDUCT ===
+
+EXPECTATIONS
+- Maintain professional behavior in all interactions
+- Be punctual and prepared for meetings and work
+- Communicate effectively and respectfully
+- Dress appropriately for your work environment
+- Avoid excessive socializing during work hours
+- Keep workspace clean and organized
+- Use company resources responsibly
+- Comply with office policies and procedures
+
+CONDUCT STANDARDS
+- No aggressive or hostile behavior towards colleagues
+- No shouting, abusive language, or name-calling
+- No disruptive behavior affecting others' work
+- No excessive personal use of company facilities
+- Maintain professional relationships with colleagues
+- Avoid creating uncomfortable situations
+
+WORKPLACE CONDUCT VIOLATIONS
+Will result in disciplinary action including:
+- Verbal warning (first offense)
+- Written warning (repeated violations)
+- Suspension (severe violations)
+- Termination (gross misconduct)
+
+=== 4. WORKPLACE HARASSMENT & DISCRIMINATION ===
+
+ZERO TOLERANCE POLICY
+DataInsight Solutions has zero tolerance for harassment, discrimination, or bullying of any kind.
+
+PROHIBITED CONDUCT
+Harassment or discrimination based on:
+- Race, color, or ethnicity
+- Gender or gender identity
+- Sexual orientation
+- Religion or belief
+- National origin
+- Marital or family status
+- Age
+- Disability or medical condition
+- Political affiliation
+- Any other protected characteristic
+
+TYPES OF HARASSMENT
+- Sexual harassment (unwanted sexual advances, comments, jokes)
+- Quid pro quo harassment (favors in exchange for benefits)
+- Hostile work environment (intimidating or offensive behavior)
+- Bullying or aggressive behavior
+- Cyberbullying through email or messaging
+- Retaliation against complainants
+
+SEXUAL HARASSMENT POLICY
+- Zero tolerance for sexual harassment of any kind
+- Covers both overt and subtle inappropriate behavior
+- Applies to office, events, and external meetings
+- Examples include:
+  - Unwanted touching or advances
+  - Sexual comments or jokes
+  - Display of sexual materials
+  - Demands for sexual favors
+  - Creating hostile work environment
+
+REPORTING
+- Report to: HR Department, Line Manager, or Ombudsman
+- Confidentiality: Your privacy will be protected
+- Investigation: Prompt and impartial investigation
+- No retaliation: Protected against adverse action
+- Support: Counseling and support services available
+
+=== 5. CONFLICT OF INTEREST ===
+
+A conflict of interest occurs when personal interests interfere with company interests.
+
+DISCLOSURE REQUIREMENTS
+Disclose any potential conflicts involving:
+- Outside employment or business
+- Financial interests in competitors or vendors
+- Accepting gifts or favors from external parties
+- Personal relationships with colleagues/vendors
+- Participation in company decisions affecting family
+
+GIFTS & ENTERTAINMENT
+- No gifts above ₹2,000 in value
+- No cash gifts or loans
+- No entertainment with underlying business expectations
+- Nominal gifts (under ₹500) may be accepted
+- All gifts must be disclosed
+
+VENDOR RELATIONSHIPS
+- No preferential treatment to vendor family members
+- All vendor relationships must be at arm's length
+- Procurement decisions must be objective and transparent
+- Competitive bidding process must be followed
+
+POLITICAL & CHARITABLE ACTIVITIES
+- Personal political activities allowed outside work
+- No company funds for political campaigns
+- Charitable donations must not conflict with business
+- No quid pro quo with charitable organizations
+
+=== 6. CONFIDENTIALITY & DATA PROTECTION ===
+
+CONFIDENTIAL INFORMATION
+Includes:
+- Customer data and relationships
+- Product development plans
+- Financial information
+- Trade secrets
+- Strategic initiatives
+- Employee personal information
+
+OBLIGATIONS
+- Maintain confidentiality during and after employment
+- Limit access to need-to-know basis only
+- Use secure channels for sensitive information
+- Properly dispose of confidential materials
+- Obtain authorization before sharing externally
+
+DATA PROTECTION
+- Comply with GDPR, CCPA, and local regulations
+- Protect customer and employee data
+- Report data breaches immediately to IT
+- Use encryption for sensitive data
+- Never leave documents or devices unattended
+- Lock your workstation when away
+
+SOCIAL MEDIA
+- Avoid posting about work matters on social media
+- Don't disclose company confidential information
+- Respect customer and colleague privacy
+- Be professional in online interactions
+- Clarify personal vs. professional views
+
+=== 7. TECHNOLOGY & INFORMATION SECURITY ===
+
+ACCEPTABLE USE POLICY
+- Company systems for business purposes only
+- Limited personal use allowed (non-excessive)
+- No illegal, offensive, or explicit content
+- No accessing confidential information unnecessarily
+
+PASSWORD SECURITY
+- Strong passwords (12+ characters, mix of types)
+- Change passwords every 90 days
+- Never share passwords with colleagues
+- Use multi-factor authentication where available
+
+EMAIL & MESSAGING
+- Professional communication standards
+- No spam or mass forwards
+- No confidential information in unencrypted email
+- Respect others' privacy and time
+- Archive emails according to retention policy
+
+INTERNET & DATA
+- No illegal downloads or file sharing
+- No accessing blocked sites
+- No removing data from company premises without authorization
+- No use of personal devices for work without approval
+- Report suspicious emails or links to IT
+
+REMOTE WORK
+- Use VPN for accessing company systems
+- Secure internet connection (not public WiFi)
+- Physical security of devices and documents
+- Video call backgrounds for confidentiality
+- Report suspicious activity immediately
+
+=== 8. HEALTH & SAFETY ===
+
+WORKPLACE SAFETY
+- Follow all safety procedures and guidelines
+- Report hazards and unsafe conditions
+- Participate in safety training programs
+- Use safety equipment when required
+- Know emergency evacuation procedures
+
+SUBSTANCE ABUSE
+- Prohibition: Alcohol, drugs in workplace
+- No reporting to work under influence
+- Pre-employment and random drug tests permitted
+- Rehabilitation support: Available and confidential
+
+VIOLENCE & THREATS
+- Zero tolerance for violence or threats
+- No weapons on company premises
+- Report threats immediately to HR/security
+- Immediate action for safety threats
+
+=== 9. COMPLIANCE WITH LAWS ===
+
+LEGAL COMPLIANCE
+- Follow all applicable laws and regulations
+- Know and comply with regulations relevant to your role
+- Avoid insider trading of company stock
+- Maintain accurate records
+- Follow accounting standards and procedures
+- Cooperate with legal and regulatory investigations
+
+ANTI-CORRUPTION
+- No bribery or corruption under any circumstances
+- No facilitation payments
+- Compliance with Foreign Corrupt Practices Act
+- Training: Annual compliance training mandatory
+
+=== 10. WHISTLEBLOWING & GRIEVANCE REDRESSAL ===
+
+WHISTLEBLOWER PROTECTION
+- Protected against retaliation for reporting violations
+- Confidential reporting mechanisms available
+- Anonymous reporting option available
+- No adverse action for good faith reports
+
+REPORTING CHANNELS
+1. Direct Manager (if not involved in issue)
+2. HR Department (hr@datainsight.com)
+3. Ombudsman (ombudsman@datainsight.com)
+4. Ethics Hotline (1800-XXX-XXXX)
+5. Anonymous reporting portal: compliance.datainsight.com
+
+INVESTIGATION PROCESS
+- Impartial investigation by HR/Compliance
+- Confidentiality maintained to extent possible
+- Prompt resolution (within 30-45 days)
+- Feedback provided to complainant
+- No retaliation against complainants
+
+GRIEVANCE REDRESSAL
+- Formal grievance process available
+- Time-bound resolution
+- Appeals mechanism
+- External arbitration if needed
+
+=== 11. DISCIPLINARY ACTIONS ===
+
+Violations may result in:
+1. Verbal warning
+2. Written warning
+3. Suspension (with/without pay)
+4. Termination of employment
+5. Legal action (for serious violations)
+
+SEVERITY FACTORS
+- Severity of violation
+- Frequency of violations
+- Employee's history
+- Impact on company/colleagues
+- Intent vs. negligence
+
+GROSS MISCONDUCT
+Immediate termination grounds:
+- Violence or threat to safety
+- Sexual harassment
+- Theft or fraud
+- Breach of confidentiality
+- Deliberate data destruction
+- Intoxication at work
+- Dishonesty in official capacity
+
+FAIR PROCESS
+- Written notice of violation
+- Opportunity to respond
+- Proper investigation
+- Right to representation
+- Appeal process available
+- Documentation maintained
+
+=== ACKNOWLEDGMENT ===
+
+All employees must read, understand, and acknowledge this Code of Conduct.
+Failure to comply may result in disciplinary action up to termination.
+This policy is subject to change at company discretion.
+
+For questions, contact HR: hr@datainsight.com

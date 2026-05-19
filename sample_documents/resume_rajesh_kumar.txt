@@ -1,0 +1,70 @@
+RAJESH KUMAR
+Senior Backend Engineer | Cloud Architect
+Phone: +91-9876543210 | Email: rajesh.kumar@email.com | LinkedIn: linkedin.com/in/rajesh-kumar
+
+PROFESSIONAL SUMMARY
+Experienced Senior Backend Engineer with 8+ years of expertise in designing and implementing scalable microservices architecture. Proven track record in cloud migration, DevOps practices, and leading high-performing engineering teams. Strong expertise in Python, Go, and Java with deep knowledge of AWS, Kubernetes, and distributed systems.
+
+CORE COMPETENCIES
+- Backend Development: Python, Go, Java, Node.js
+- Cloud Platforms: AWS (EC2, S3, Lambda, RDS), GCP, Azure
+- Containerization & Orchestration: Docker, Kubernetes, Helm
+- Databases: PostgreSQL, MongoDB, Redis, DynamoDB
+- Message Queues: RabbitMQ, Kafka, AWS SQS
+- CI/CD: Jenkins, GitLab CI, GitHub Actions
+- Monitoring & Logging: ELK Stack, Prometheus, Grafana, Datadog
+- Agile Methodologies: Scrum, Kanban
+
+PROFESSIONAL EXPERIENCE
+
+Senior Backend Engineer | TechCore Solutions, Bangalore | June 2021 - Present
+- Led microservices migration of monolithic application, improving system scalability by 300%
+- Designed and implemented event-driven architecture using Apache Kafka, processing 500K+ events/day
+- Managed team of 5 engineers, conducted code reviews, and mentored junior developers
+- Implemented comprehensive monitoring using ELK stack, reducing MTTR by 45%
+- Optimized database queries and caching strategies, reducing API response time from 2s to 200ms
+- Established CI/CD pipelines using GitLab CI, reducing deployment time from 2 hours to 15 minutes
+
+Backend Engineer | DataSystems Inc., Bangalore | March 2018 - May 2021
+- Developed RESTful APIs using Python FastAPI serving 50M+ requests per month
+- Implemented Redis caching layer, reducing database load by 60%
+- Migrated legacy applications to AWS, achieving 40% cost reduction
+- Set up Kubernetes clusters and containerized all microservices
+- Implemented comprehensive logging and monitoring infrastructure
+
+Junior Backend Engineer | WebFlow Technologies, Pune | July 2015 - February 2018
+- Developed backend services using Java Spring Boot for e-commerce platform
+- Built payment integration modules with third-party providers
+- Participated in agile development cycles and daily standups
+- Wrote unit and integration tests achieving 85% code coverage
+
+EDUCATION
+Bachelor of Technology (B.Tech) in Computer Science and Engineering
+Indian Institute of Technology (IIT) Delhi | Graduated: May 2015
+CGPA: 8.2/10.0
+
+CERTIFICATIONS
+- AWS Solutions Architect Professional (2022)
+- Certified Kubernetes Application Developer (CKAD) (2021)
+- MongoDB Certified Developer (2020)
+
+TECHNICAL SKILLS MATRIX
+Cloud Platforms: AWS (Expert), GCP (Intermediate), Azure (Intermediate)
+Programming: Python (Expert), Go (Expert), Java (Advanced), Node.js (Intermediate)
+Databases: PostgreSQL (Expert), MongoDB (Expert), Redis (Advanced)
+DevOps: Kubernetes (Expert), Docker (Expert), CI/CD (Advanced)
+
+NOTABLE PROJECTS
+- Event Processing Pipeline: Built high-throughput Kafka-based event processing system handling 500K+ events/day with 99.99% uptime
+- Microservices Migration: Led complete redesign of monolithic system into microservices, improving deployment frequency from monthly to daily
+- Cost Optimization: Implemented multi-cloud strategy and resource optimization, reducing monthly cloud spend by $50K
+
+LANGUAGES
+- English: Fluent
+- Hindi: Native
+- Spanish: Basic
+
+ADDITIONAL INFORMATION
+- Active contributor to open-source projects on GitHub (2K+ stars)
+- Speaker at tech conferences: PyCon India 2022, KubeCon 2021
+- Regularly write technical blogs on Medium (50K+ followers)

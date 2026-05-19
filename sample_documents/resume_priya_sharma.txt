@@ -1,0 +1,66 @@
+RESUME
+======
+
+Name: Priya Sharma
+Email: priya.sharma@email.com
+Phone: +91-9876543210
+Location: Bangalore, India
+LinkedIn: linkedin.com/in/priyasharma
+
+PROFESSIONAL SUMMARY
+--------------------
+Passionate software engineer with 5 years of experience in backend development, microservices architecture, and cloud-native applications. Proven track record of delivering high-quality, scalable solutions in fast-paced startup environments. Strong skills in Python, distributed systems, and team collaboration.
+
+EDUCATION
+---------
+B.Tech in Computer Science and Engineering
+National Institute of Technology, Trichy — 2019
+CGPA: 8.7/10
+
+WORK EXPERIENCE
+---------------
+
+Senior Software Engineer | StartupAI Pvt Ltd | Jan 2022 – Present
+- Designed and built scalable microservices using Python FastAPI handling 10,000+ requests/second
+- Led migration from monolithic architecture to microservices, reducing deployment time by 60%
+- Implemented real-time data pipeline using Apache Kafka for ML model serving
+- Mentored 4 junior developers and conducted weekly code review sessions
+- Built CI/CD pipeline using GitHub Actions and Docker, achieving 99.9% deployment success rate
+- Reduced API response time by 40% through database query optimization and Redis caching
+
+Software Engineer | TechSolutions India | Jul 2019 – Dec 2021
+- Developed RESTful APIs using Django and PostgreSQL for e-commerce platform
+- Implemented automated testing framework increasing code coverage from 45% to 85%
+- Designed and maintained MySQL and MongoDB databases for product catalog
+- Collaborated with frontend team to integrate React-based UI with backend services
+- Participated in Agile sprints and contributed to sprint planning and retrospectives
+
+TECHNICAL SKILLS
+----------------
+Languages: Python, JavaScript, SQL, Go (basic)
+Frameworks: FastAPI, Django, Flask, React (basic)
+Databases: PostgreSQL, MySQL, MongoDB, Redis
+Cloud: AWS (EC2, S3, Lambda, RDS, ECS), Docker, Kubernetes
+Tools: Git, GitHub Actions, Jenkins, Terraform, Grafana, Prometheus
+Concepts: Microservices, REST APIs, Event-driven architecture, CI/CD, Agile
+
+CERTIFICATIONS
+--------------
+- AWS Certified Solutions Architect – Associate (2023)
+- Python for Data Science — Coursera (2021)
+
+PROJECTS
+--------
+1. Real-time Analytics Dashboard
+   - Built a real-time analytics system processing 1M+ events/day
+   - Tech: Python, Kafka, ClickHouse, Grafana
+
+2. AI-powered Customer Support Bot
+   - Developed an NLP-based chatbot reducing support tickets by 30%
+   - Tech: Python, LangChain, OpenAI, FastAPI
+
+ACHIEVEMENTS
+------------
+- Hackathon Winner — TechCorp Innovation Challenge 2023
+- Speaker at PyCon India 2022 — "Scaling Python Microservices"
+- Open-source contributor to FastAPI and Pydantic libraries

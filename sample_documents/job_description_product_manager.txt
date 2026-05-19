@@ -1,0 +1,91 @@
+JOB DESCRIPTION
+Position: Senior Product Manager - Analytics Platform
+
+Company: DataInsight Solutions
+Location: Bangalore, India (Remote-friendly)
+Employment Type: Full-time
+Seniority Level: Senior Management
+Salary Range: ₹25-35 LPA (based on experience)
+
+ABOUT THE COMPANY
+DataInsight Solutions is a leading SaaS company providing advanced analytics and business intelligence solutions to enterprise clients across industries. With 500+ employees and clients in 40+ countries, we're growing rapidly and looking for experienced product leaders.
+
+ROLE OVERVIEW
+We're seeking an experienced Senior Product Manager to lead the development and go-to-market strategy for our flagship Analytics Platform. You'll work with cross-functional teams including engineering, design, marketing, and sales to deliver products that drive customer value and business growth.
+
+KEY RESPONSIBILITIES
+- Define and communicate product vision, strategy, and roadmap for Analytics Platform
+- Conduct user research and market analysis to identify customer needs and market opportunities
+- Create detailed product requirements and specifications for new features
+- Prioritize features and work items based on business impact and user value
+- Lead cross-functional product development teams through delivery of major features
+- Analyze product metrics and user data to drive data-informed product decisions
+- Present product strategy and progress to executive leadership and board members
+- Manage product lifecycle from conception through launch and post-launch optimization
+- Build and maintain relationships with key enterprise customers
+- Collaborate with sales and marketing teams on go-to-market strategies
+
+REQUIRED QUALIFICATIONS
+- 7+ years of product management experience, with at least 3 years in B2B SaaS
+- Proven track record of shipping multiple successful products used by millions
+- Strong understanding of analytics, data visualization, and BI tools (Tableau, Power BI, Looker)
+- Experience with technical product management and API-first products
+- Excellent written and verbal communication skills
+- Strong analytical and problem-solving abilities
+- Experience with Agile/Scrum development methodologies
+- Knowledge of product metrics, analytics, and data-driven decision making
+- Bachelor's degree in Computer Science, Engineering, Business, or related field
+
+PREFERRED QUALIFICATIONS
+- Experience with machine learning and AI-powered analytics
+- Previous startup experience or venture-backed companies
+- Experience in designing enterprise integrations and partnerships
+- Knowledge of cloud platforms (AWS, Azure, GCP)
+- MBA or advanced degree in related field
+- Public speaking or conference talk experience
+- Knowledge of compliance and security requirements (SOC2, GDPR)
+
+SKILLS & COMPETENCIES
+- Product Strategy & Vision
+- Technical Acumen
+- Data Analysis & Metrics
+- User Research & Customer Empathy
+- Cross-functional Leadership
+- Communication & Presentation
+- Problem-solving & Decision Making
+- Stakeholder Management
+- Market Analysis & Competitive Intelligence
+
+WHAT WE OFFER
+- Competitive salary and performance bonuses
+- Stock options with 4-year vesting
+- Comprehensive health insurance (medical, dental, vision)
+- Flexible work hours and remote work options
+- Professional development budget (₹2 lakhs annually)
+- Annual learning and conference budget
+- 20 days paid time off + public holidays
+- Parental leave (12 weeks)
+- Gym membership and wellness programs
+- Free snacks and beverages in office
+- Collaborative and innovative work environment
+- Opportunity to work with world-class talent
+
+TEAM STRUCTURE
+You'll report to the VP of Product and lead a team of 2-3 Associate Product Managers. You'll work closely with:
+- Engineering teams (20+ engineers)
+- Design team
+- Data science team
+- Sales and customer success teams
+
+INTERVIEW PROCESS
+1. Initial phone screening (30 minutes)
+2. Technical PM case study (take-home, 3-4 hours)
+3. Product strategy discussion (60 minutes)
+4. Cross-functional interviews with Engineering, Design, and Sales leads (45 min each)
+5. Executive round with VP Product / CEO (45 minutes)
+6. Reference checks and offer discussion
+
+HOW TO APPLY
+Please submit your resume, cover letter, and links to any publicly shared product work (blog posts, case studies, presentations) to careers@datainsight.com with subject line "Senior Product Manager Application - [Your Name]"
+
+Join us in building the future of analytics! 🚀
