@@ -329,11 +329,11 @@ The Admin AI Chat is a specialized interface for administrators to query and ana
 
 ## Run Backend
 
-cd d:\DAIVTECH_PROJECTS\RAG
+
 .venv\Scripts\python.exe run_server.py
 
 
 ## Run Frontend
 
-cd d:\DAIVTECH_PROJECTS\RAG
+
 .venv\Scripts\python.exe run_frontend.py
